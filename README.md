@@ -1,140 +1,59 @@
-<div align="center">
-
 # Muhammad Farid Zaki
 
-### Full-Stack Engineer — AI · Web3 · Mobile
+**Full-stack engineer in Jakarta, working across AI, Web3 and mobile.**
 
-I ship the whole path: train and serve the model, write the API around it, put the app in the store, keep it running.
+I ship the whole path: train and serve the model, write the API around it, put the app in the store, keep it running. I run an independent product lab with ten products live, among them a pay-per-call AI API and a website security scanner. Before that I spent my time on React Native, with 10+ published apps.
 
 [**Portfolio**](https://mfzaki.com) · [**LinkedIn**](https://www.linkedin.com/in/mfzaki/) · [**Email**](mailto:muhammadfarid.zaki@gmail.com)
 
-![Focus](https://img.shields.io/badge/Focus-AI%20%C2%B7%20Web3%20%C2%B7%20Mobile-d4a574?style=flat-square)
-![Experience](https://img.shields.io/badge/Experience-4%2B%20years-22c55e?style=flat-square)
-![Based in](https://img.shields.io/badge/Jakarta-UTC%2B7-6b7280?style=flat-square)
+## Products I run
 
-</div>
+- **AI inference API.** One HTTP call is one purchase, with no signup, API key or subscription needed. Paid in crypto across several chains, by card, or with QRIS. OpenAI-compatible, so an existing client works unchanged. 180+ models from 30+ providers, from $0.001 a call.<br>
+  <sub>TypeScript · Cloudflare Workers · x402</sub>
+- **Website security scanner.** A free 67-point check in two seconds, then deep scans and authorised attack simulations on domains the owner has verified, with a fix for every finding.<br>
+  <sub>httpx · katana · OWASP ZAP · nuclei</sub>
+- **Solana tipping for streamers.** Viewers tip in SOL or USDC and the alert shows up in OBS in real time.
+- **Solana arcade.** Browser games with on-chain staking and a leaderboard.
 
----
+Also live: website hosting, an AI video editor, an AI teammate that works overnight, a hiring platform with AI screening, an MCP server, and a NEAR contract that caps what an AI agent can spend.
 
-## About
+Names, screenshots and links are on [**mfzaki.com**](https://mfzaki.com/#work).
 
-Mobile developer with **4+ years** of professional experience, mostly in React Native, working out of **Jakarta, Indonesia**. I run an independent **Web3 and AI product lab** with three products live.
+## Open source
 
-The AI work is hands-on rather than wrapper-deep: face recognition, object detection, OCR, speech recognition and LLM integration, in the browser and on-premises. **Rust** has moved from reading to shipping — a desktop panel applet, and on-chain Solana programs.
+- [**desktop-mcp**](https://github.com/Zetakai/desktop-mcp): desktop vision and control for language models over MCP, built for Linux and Wayland, where the usual computer-use tooling does not run. Python.
+- [**cosmic-ext-applet-crypto**](https://github.com/Gliana-Labs/cosmic-ext-applet-crypto): live crypto prices with seven-day sparklines, as a native panel applet for the COSMIC desktop. Rust.
+- [**signa**](https://github.com/Zetakai/signa): sign language detection in the browser for ASL, SIBI and BISINDO. Inference runs client-side, so no video leaves the device. [Live demo](https://signa-9rf.pages.dev/).
+- [**solana-crowdfunding**](https://github.com/Zetakai/solana-crowdfunding): an on-chain crowdfunding program. Rust.
 
----
+Smaller experiments: [coco-face-recog](https://github.com/Zetakai/coco-face-recog) · [CocoSpeak](https://github.com/Zetakai/CocoSpeak) · [llm-chat](https://github.com/Zetakai/llm-chat)
 
-## Featured Work
+## Published apps
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### AI Inference Platform
-**Founder · Live**
-
-Pay-per-call AI inference. One HTTP call is one purchase: no signup, no API key, no subscription, settled as it happens in crypto across several chains, by card, or with QRIS. OpenAI-compatible, so an existing client works against it unchanged.
-
-**128 models · 9 modalities · 24+ providers · 64 tools · from $0.001/call**
-
-**Stack:** TypeScript · Cloudflare Workers · x402
-
-</td>
-<td width="50%" valign="top">
-
-### Published Mobile Apps
-**React Native · 10+ shipped**
-
-More than ten applications on Google Play and the App Store — HRIS, logistics tracking, asset management and other business systems, in daily use.
-
-[Google Play](https://play.google.com/store/apps/developer?id=Macra) · [App Store](https://apps.apple.com/id/developer/pt-macra-teknologi-indonesia/id1653331270)
-
-**Stack:** React Native · Expo · Firebase · FFmpeg · Maps SDK
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [cosmic-ext-applet-crypto](https://github.com/Gliana-Labs/cosmic-ext-applet-crypto)
-**Rust · Open source · MIT**
-
-Live cryptocurrency prices with seven-day sparklines, as a native panel applet for the COSMIC desktop. Built on libcosmic and talking to CoinGecko directly, so there is no API key to configure.
-
-**Stack:** Rust · libcosmic · CoinGecko
-
-</td>
-<td width="50%" valign="top">
-
-### [desktop-mcp](https://github.com/Zetakai/desktop-mcp)
-**AI Tooling · Open source**
-
-Desktop vision and control for language models over MCP, built for Linux and Wayland where the usual computer-use tooling does not run. Absolute uinput input, pixel-exact on COSMIC.
-
-**Stack:** Python · Model Context Protocol
-
-</td>
-</tr>
-</table>
-
-**Also shipping:** [Signa](https://signa-9rf.pages.dev/) — in-browser sign language detection, ASL/SIBI/BISINDO, inference client-side so no video leaves the device ([source](https://github.com/Zetakai/signa)) · a Solana tipping platform for streamers with real-time OBS alerts · a Solana arcade with on-chain staking and leaderboard · [solana-crowdfunding](https://github.com/Zetakai/solana-crowdfunding) (Rust) · [coco-face-recog](https://github.com/Zetakai/coco-face-recog) · [CocoSpeak](https://github.com/Zetakai/CocoSpeak) · [llm-chat](https://github.com/Zetakai/llm-chat)
-
-<div align="center">
-
-[View All Projects →](https://github.com/Zetakai?tab=repositories)
-
-</div>
-
----
+More than ten React Native apps on [Google Play](https://play.google.com/store/apps/developer?id=Macra) and the [App Store](https://apps.apple.com/id/developer/pt-macra-teknologi-indonesia/id1653331270): HRIS, logistics tracking, asset management and other business systems, in daily use.
 
 ## Stack
 
-| | |
+| Area | What I use |
 |---|---|
 | **Languages** | TypeScript · JavaScript · Python · Go · Rust |
-| **Frontend** | React · Next.js · Svelte / SvelteKit · Vue · Nuxt |
-| **Mobile** | React Native · Expo |
+| **Frontend & mobile** | React · Next.js · Svelte / SvelteKit · Vue · Nuxt · React Native · Expo |
 | **Backend** | Node.js · NestJS · FastAPI · Flask · GraphQL · REST · WebSocket |
 | **AI / ML** | PyTorch · TensorFlow · Keras · scikit-learn · OpenCV · MediaPipe · Claude · MCP · LangChain · Ollama |
-| **Cloud & Infra** | Cloudflare (Workers, Pages, D1, R2) · GCP · AWS · Azure · Firebase · Vercel |
+| **Cloud** | Cloudflare (Workers, Pages, D1, R2) · GCP · AWS · Azure · Firebase · Vercel |
 | **Web3** | Solana · Anchor · x402 · Algorand |
 
-**Applied AI:** Computer Vision · Face Recognition · Object Detection · OCR · Speech Recognition · LLM Integration · Agents
+<details>
+<summary>Certifications and GitHub activity</summary>
+
+<br>
+
+Software & Data Engineering · Engineering with Python · Relational Databases (SQL) · React Native · JavaScript · Go
+
+<img src="https://github-readme-stats.vercel.app/api?username=Zetakai&hide=stars&hide_rank=true&show_icons=true&hide_border=true&theme=transparent" alt="GitHub activity for Zetakai: commits in the last year, pull requests, issues and repositories contributed to">
+
+</details>
 
 ---
 
-## By the Numbers
-
-<div align="center">
-
-| Apps Shipped | Products Live | Certifications | Experience |
-|:------------:|:-------------:|:--------------:|:----------:|
-| **10+** | **3** | **6** | **4+ yrs** |
-
-</div>
-
-**Certifications:** Software & Data Engineering · Engineering with Python · Relational Databases (SQL) · React Native · JavaScript · Go
-
----
-
-## GitHub
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Zetakai&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Zetakai&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Zetakai&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-<div align="center">
-
-**Open to collaborations, high-impact projects, and the occasional hard problem.**
-
-[mfzaki.com](https://mfzaki.com) · [muhammadfarid.zaki@gmail.com](mailto:muhammadfarid.zaki@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mfzaki/)
-
-</div>
+Open to collaborations and the occasional hard problem: [muhammadfarid.zaki@gmail.com](mailto:muhammadfarid.zaki@gmail.com)
