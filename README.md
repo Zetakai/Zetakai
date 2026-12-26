@@ -6,7 +6,7 @@
 
 I ship the whole path: train and serve the model, write the API around it, put the app in the store, keep it running.
 
-[**Portfolio**](https://mfzaki.com) · [**LinkedIn**](https://www.linkedin.com/in/mfzaki/) · [**Email**](mailto:muhammadfarid.zaki@gmail.com)
+[**Portfolio**](https://mfzaki.com) · [**LinkedIn**](https://www.linkedin.com/in/mfzaki/)
 
 ![Focus](https://img.shields.io/badge/Focus-AI%20%C2%B7%20Web3%20%C2%B7%20Mobile-d4a574?style=flat-square)
 ![Experience](https://img.shields.io/badge/Experience-4%2B%20years-22c55e?style=flat-square)
@@ -158,6 +158,6 @@ Desktop vision and control for language models over MCP, built for Linux and Way
 
 **Open to collaborations, high-impact projects, and the occasional hard problem.**
 
-[mfzaki.com](https://mfzaki.com) · [muhammadfarid.zaki@gmail.com](mailto:muhammadfarid.zaki@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mfzaki/)
+[mfzaki.com](https://mfzaki.com) · [LinkedIn](https://www.linkedin.com/in/mfzaki/)
 
 </div>
